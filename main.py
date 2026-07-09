@@ -13,7 +13,7 @@ dp = Dispatcher()
 
 @dp.message(Command('start'))
 async def start_command(message: Message):
-    await message.answer('Привет!,, Я обычный бaт.')
+    await message.answer('Привет!,, Я обычный бaт20.')
 
 async def main():
     await dp.start_polling(bot)
